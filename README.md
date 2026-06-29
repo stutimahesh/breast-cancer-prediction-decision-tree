@@ -107,6 +107,5 @@ python decision_tree.py
 * Train-Test Split
 * Model Evaluation
 
-
 ---
-If you found this project helpful, consider giving it a ⭐ on GitHub!
+
